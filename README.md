@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Open%20to-Senior%20%2F%20Lead%20Backend%20%26%20AI%20roles-3B82F6?style=for-the-badge" alt="Open to roles" />
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=mostafaelnaggar-dev&color=3b82f6&style=flat-square&label=Profile+Views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=mostafa-elnagar-sci&color=3b82f6&style=flat-square&label=Profile+Views" alt="Profile views" />
 
 </div>
 
@@ -69,16 +69,16 @@ I'm **Mostafa Elnagar**, a Senior Backend Engineer and Technical Lead with **8+ 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mostafaelnaggar-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafaelnaggar-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mostafa-elnagar-sci&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafa-elnagar-sci&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mostafaelnaggar-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=mostafa-elnagar-sci&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mostafaelnaggar-dev&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mostafa-elnagar-sci&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
 </p>
 
 ---
